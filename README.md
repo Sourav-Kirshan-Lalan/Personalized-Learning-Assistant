@@ -44,13 +44,14 @@ It then automatically extracts both **text and visual information (like diagrams
 
 ## 🧠 API Endpoints
 
-  Endpoint       Method   Description
-  -------------- -------- -------------------------------------
-  `/`            GET      Root endpoint with basic info
-  `/health`      GET      Health check endpoint
-  `/upload/`     POST     Upload and process PDF/PPTX files
-  `/chat/`       POST     Ask questions from uploaded content
-  `/practice/`   POST     Generate practice problems
+| Endpoint | Method | Description |
+|-----------|--------|-------------|
+| `/` | **GET** | Root endpoint with basic info |
+| `/health` | **GET** | Health check endpoint |
+| `/upload/` | **POST** | Upload and process PDF/PPTX files |
+| `/chat/` | **POST** | Ask questions from uploaded content |
+| `/practice/` | **POST** | Generate practice problems |
+
 
 ------------------------------------------------------------------------
 
