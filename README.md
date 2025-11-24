@@ -1,4 +1,4 @@
-# 🎓 Personalized Learning Assistant Multi Model RAG
+# 🎓 Personalized Learning Assistant Multimodal RAG
 
 **Personalized Learning Assistant** is a **multimodal Retrieval-Augmented Generation (RAG)** system I built to demonstrate how **AI can revolutionize learning experiences** through text–image understanding and personalized interaction.
 
